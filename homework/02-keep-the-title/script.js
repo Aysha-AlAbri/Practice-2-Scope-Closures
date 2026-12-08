@@ -8,10 +8,10 @@
 // Sale
 // Shop
 
-let title = "Shop";
+const title = "Shop";
 
 function getSaleTitle() {
-  title = "Sale";
+  let title = "Sale";
   return title;
 }
 
